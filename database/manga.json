@@ -1,0 +1,45 @@
+/* schemaV1.0 Rev 0 - Core Manga Data Structure */
+{
+  "manga_id": "a-dragonslayers-peerless-regression",
+  "title": "A Dragonslayer’s Peerless Regression",
+  "alternative_title": "The Peerless Regression of the Dragon Slayer, 용살자의 역행",
+  "status": "Ongoing",
+  "author": "Tang Gidong",
+  "artist": "Studio Inus",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Regression",
+    "Shounen"
+  ],
+  "type": "Manhwa",
+  "release_year": 2023,
+  "rating": 4.7,
+  "cover_url": "https://raw.githubusercontent.com/username/repo-storage/main/assets/manga/a-dragonslayers-peerless-regression/cover.jpg",
+  "synopsis": "Slayer naga terkuat, Siegfried, gugur dalam pertempuran terakhir melawan Raja Naga. Namun, alih-alih mati, ia terbangun kembali di masa lalunya sebagai seorang prajurit kelas bawah yang lemah. Berbekal ingatan masa depan dan tekad untuk menyelamatkan dunia dari kehancuran, ia memulai kembali perjalanannya untuk menjadi Dragonslayer yang tak tertandingi.",
+  "chapters": [
+    {
+      "chapter_number": "01",
+      "chapter_title": "Prologue: Kehancuran dan Awal Mula",
+      "images": [
+        "https://raw.githubusercontent.com/username/repo-storage/main/assets/manga/a-dragonslayers-peerless-regression/ch-01/001.jpg",
+        "https://raw.githubusercontent.com/username/repo-storage/main/assets/manga/a-dragonslayers-peerless-regression/ch-01/002.jpg",
+        "https://raw.githubusercontent.com/username/repo-storage/main/assets/manga/a-dragonslayers-peerless-regression/ch-01/003.jpg",
+        "https://raw.githubusercontent.com/username/repo-storage/main/assets/manga/a-dragonslayers-peerless-regression/ch-01/004.jpg",
+        "https://raw.githubusercontent.com/username/repo-storage/main/assets/manga/a-dragonslayers-peerless-regression/ch-01/005.jpg"
+      ]
+    },
+    {
+      "chapter_number": "02",
+      "chapter_title": "Kesempatan Kedua",
+      "images": [
+        "https://raw.githubusercontent.com/username/repo-storage/main/assets/manga/a-dragonslayers-peerless-regression/ch-02/001.jpg",
+        "https://raw.githubusercontent.com/username/repo-storage/main/assets/manga/a-dragonslayers-peerless-regression/ch-02/002.jpg",
+        "https://raw.githubusercontent.com/username/repo-storage/main/assets/manga/a-dragonslayers-peerless-regression/ch-02/003.jpg",
+        "https://raw.githubusercontent.com/username/repo-storage/main/assets/manga/a-dragonslayers-peerless-regression/ch-02/004.jpg",
+        "https://raw.githubusercontent.com/username/repo-storage/main/assets/manga/a-dragonslayers-peerless-regression/ch-02/005.jpg"
+      ]
+    }
+  ]
+}
